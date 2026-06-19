@@ -1,0 +1,298 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0b0f1a;
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+    background: #0f172a;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 45px;
+    height: 45px;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+
+/* HERO (IMPROVED WITH IMAGE FEEL) */
+.hero {
+    min-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+
+    /* HERO IMAGE BACKGROUND (YOU WILL ADD IMAGE LATER) */
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)),
+        url("images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h2 {
+    font-size: 45px;
+    color: #00e5ff;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 850px;
+    line-height: 1.6;
+    margin: 0 auto 20px;
+    color: #ddd;
+}
+
+.hero button {
+    padding: 12px 25px;
+    border: none;
+    background: #00e5ff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 6px;
+}
+
+.hero button:hover {
+    transform: scale(1.1);
+}
+
+/* SECTIONS */
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    color: #00e5ff;
+    margin-bottom: 20px;
+}
+
+/* CARDS */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    width: 280px;
+    background: #111827;
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+    border: 1px solid transparent;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border: 1px solid #00e5ff;
+    box-shadow: 0 0 15px #00e5ff;
+}
+
+/* TIMETABLE STYLE (SCHEDULE IMPROVED) */
+.schedule-box {
+    max-width: 900px;
+    margin: auto;
+}
+
+.time-card {
+    background: #111827;
+    padding: 20px;
+    margin: 15px 0;
+    border-left: 4px solid #00e5ff;
+    text-align: left;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.time-card:hover {
+    transform: translateX(10px);
+    box-shadow: 0 0 10px #00e5ff;
+}
+
+/* GALLERY GRID (REAL GALLERY FEEL) */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    padding: 20px;
+}
+
+.gallery-item {
+    background: #111827;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.gallery-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00e5ff;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    margin: auto;
+}
+
+form input,
+form textarea {
+    margin: 10px 0;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+}
+
+form button {
+    background: #00e5ff;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+form button:hover {
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #0f172a;
+    margin-top: 40px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    form {
+        width: 90%;
+    }
+}
+
+/* ABOUT HERO */
+.about-hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 20px;
+}
+
+.about-hero img {
+    width: 320px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px #00e5ff;
+}
+
+.about-text {
+    max-width: 600px;
+    text-align: left;
+}
+
+.about-text h3 {
+    color: #00e5ff;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.about-text p {
+    line-height: 1.6;
+    color: #ddd;
+}
+
+/* SMALL ICON CARDS */
+.icon-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #111827;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.icon-card:hover {
+    transform: translateX(8px);
+    box-shadow: 0 0 10px #00e5ff;
+}
+
+.icon-card img {
+    width: 40px;
+    height: 40px;
+}
+
+/* SCHEDULE IMAGE CARD */
+.time-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.time-card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
