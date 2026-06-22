@@ -33,6 +33,10 @@ body {
     height: 45px;
 }
 
+nav {
+    display: flex;
+}
+
 nav a {
     color: white;
     margin: 0 10px;
@@ -44,7 +48,16 @@ nav a:hover {
     color: #00e5ff;
 }
 
-/* HERO (IMPROVED WITH IMAGE FEEL) */
+.hamburger {
+    display: none;
+    font-size: 25px;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 5px;
+    color: white;
+}
+
+/* HERO */
 .hero {
     min-height: 90vh;
     display: flex;
@@ -52,8 +65,6 @@ nav a:hover {
     align-items: center;
     text-align: center;
     padding: 40px;
-
-    /* HERO IMAGE BACKGROUND (YOU WILL ADD IMAGE LATER) */
     background:
         linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)),
         url("images/hero.jpg");
@@ -122,7 +133,7 @@ nav a:hover {
     box-shadow: 0 0 15px #00e5ff;
 }
 
-/* TIMETABLE STYLE (SCHEDULE IMPROVED) */
+/* SCHEDULE */
 .schedule-box {
     max-width: 900px;
     margin: auto;
@@ -136,6 +147,8 @@ nav a:hover {
     text-align: left;
     border-radius: 8px;
     transition: 0.3s;
+    position: relative;
+    overflow: hidden;
 }
 
 .time-card:hover {
@@ -143,7 +156,15 @@ nav a:hover {
     box-shadow: 0 0 10px #00e5ff;
 }
 
-/* GALLERY GRID (REAL GALLERY FEEL) */
+.time-card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+/* GALLERY */
 .gallery-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -205,31 +226,7 @@ footer {
     margin-top: 40px;
 }
 
-/* RESPONSIVE */
-@media (max-width: 768px) {
-    .navbar {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    nav {
-        margin-top: 10px;
-    }
-
-    .hero h2 {
-        font-size: 28px;
-    }
-
-    .card {
-        width: 90%;
-    }
-
-    form {
-        width: 90%;
-    }
-}
-
-/* ABOUT HERO */
+/* ABOUT */
 .about-hero {
     display: flex;
     flex-wrap: wrap;
@@ -261,7 +258,7 @@ footer {
     color: #ddd;
 }
 
-/* SMALL ICON CARDS */
+/* ICON CARDS */
 .icon-card {
     display: flex;
     align-items: center;
@@ -283,16 +280,47 @@ footer {
     height: 40px;
 }
 
-/* SCHEDULE IMAGE CARD */
-.time-card {
-    position: relative;
-    overflow: hidden;
-}
+/* MOBILE */
+@media screen and (max-width: 768px) {
 
-.time-card img {
-    width: 100%;
-    height: 120px;
-    object-fit: cover;
-    border-radius: 8px;
-    margin-bottom: 10px;
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background: #0f172a;
+        margin-top: 10px;
+    }
+
+    nav.show {
+        display: flex;
+    }
+
+    nav a {
+        display: block;
+        width: 100%;
+        padding: 15px;
+        margin: 0;
+        border-top: 1px solid #333;
+        text-align: center;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    form {
+        width: 90%;
+    }
 }
